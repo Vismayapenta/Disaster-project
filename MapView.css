@@ -1,0 +1,63 @@
+
+.map-page {
+  margin-top: 25px;
+}
+
+.map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.map-heading h2 {
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.map-heading p {
+  font-size: 12px;
+  color: #8495ad;
+  margin: 0;
+}
+
+.map-status {
+  color: #8fdaa9;
+  background: #203d39;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.map-container {
+  height: 510px;
+  width: 100%;
+  border: 1px solid #304361;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.map-legend {
+  display: flex;
+  gap: 25px;
+  margin-top: 16px;
+  color: #aab7ca;
+  font-size: 11px;
+}
+
+.map-legend span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.map-legend i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.map-legend .red { background: #ff5252; }
+.map-legend .orange { background: #ffb74d; }
+.map-legend .green { background: #4caf91; }
